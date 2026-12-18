@@ -1,0 +1,6 @@
+{
+  "name": "SMART SCHOOL BELL - SD NEGERI 1 NGANTRU",
+  "description": "Sistem Bel Sekolah Digital Otomatis, Terjadwal, dan Kontrol Manual SD Negeri 1 Ngantru (BERLIAN - Beriman, Berilmu, dan Peduli Lingkungan).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
